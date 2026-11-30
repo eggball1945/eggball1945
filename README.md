@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:24283b&height=200&section=header&text=Iqbal%20Fadilah&fontSize=44&fontColor=7aa2f7&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Backend%20%26%20Cybersecurity%20Enthusiast&descAlignY=60&descSize=16&descColor=a9b1d6" width="100%" alt="Iqbal Fadilah Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:24283b&height=200&section=header&text=Iqbal%20Fadilah&fontSize=44&fontColor=7aa2f7&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20Cybersecurity%20%7C%20GNOME%20Extensions&descAlignY=60&descSize=16" width="100%" alt="Iqbal Fadilah Header" />
 </div>
 
 <p align="center">
@@ -15,23 +15,24 @@
 
 ## About Me
 
-I am a **Web Developer** with a strong interest in **Fullstack Engineering** and **Cybersecurity**. I focus on building reliable, maintainable, and secure web applications using modern backend and frontend ecosystems such as **Laravel**, **Node.js**, **Next.js**, and **TypeScript**.
+I am a **Developer** focusing on **Web Development**, **Cybersecurity**, and **GNOME Shell Extensions**. I enjoy building reliable, secure software across web and Linux desktop environments while expanding into cross-platform and systems programming with **Dart**, **Flutter**, and **Rust**.
 
 | Focus Area | Details |
 | :--- | :--- |
-| **Current Focus** | Laravel, Backend Architecture, and Fullstack Web Applications |
-| **Security Interest** | Web Application Security & Cybersecurity Fundamentals |
-| **Long-Term Goals** | Become a well-rounded Fullstack Developer and build secure, high-impact software |
+| **Current Focus** | Web Development, Cybersecurity, and GNOME Shell Extensions |
+| **Currently Learning** | Dart, Flutter, and Rust |
+| **Security Interest** | Web Application Security & Cybersecurity Engineering |
 | **Mindset** | Always learning, always building |
 
 <br />
 
-## Current Projects
+## Current Projects & Focus
 
-| Project | Description | Core Stack |
+| Area | Focus & Scope | Core Technologies |
 | :--- | :--- | :--- |
-| **Solo Project E-Commerce** | End-to-end e-commerce web application built independently, focusing on storefront UX and backend workflows. | Fullstack Web, Database & ORM |
-| **Laravel Public Complaint System** | Web-based public reporting and complaint management platform with structured ticketing and admin handling. | PHP, Laravel, MySQL, Tailwind CSS |
+| **Web Development** | Building modern, maintainable fullstack web applications and backend services. | Laravel, Next.js, Node.js, TypeScript |
+| **Cybersecurity** | Exploring web application security, vulnerability analysis, and defensive engineering. | Python, Web Security, Linux |
+| **GNOME Extensions** | Developing custom extensions to enhance productivity and workflow on the GNOME desktop environment. | JavaScript, GNOME Shell, GJS |
 
 <br />
 
@@ -41,10 +42,10 @@ I am a **Web Developer** with a strong interest in **Fullstack Engineering** and
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=3178C6) ![PHP](https://img.shields.io/badge/PHP-1a1b27?style=for-the-badge&logo=php&logoColor=777BB4) ![Python](https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=3776AB) ![HTML5](https://img.shields.io/badge/HTML5-1a1b27?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1a1b27?style=for-the-badge&logo=css3&logoColor=1572B6) |
-| **Frameworks & Runtime** | ![Laravel](https://img.shields.io/badge/Laravel-1a1b27?style=for-the-badge&logo=laravel&logoColor=FF2D20) ![Next.js](https://img.shields.io/badge/Next.js-1a1b27?style=for-the-badge&logo=next.js&logoColor=ffffff) ![Node.js](https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=node.js&logoColor=6DA55F) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC) ![Vite](https://img.shields.io/badge/Vite-1a1b27?style=for-the-badge&logo=vite&logoColor=646CFF) |
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-1a1b27?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-1a1b27?style=for-the-badge&logo=typescript&logoColor=3178C6) ![PHP](https://img.shields.io/badge/PHP-1a1b27?style=for-the-badge&logo=php&logoColor=777BB4) ![Python](https://img.shields.io/badge/Python-1a1b27?style=for-the-badge&logo=python&logoColor=3776AB) ![Dart](https://img.shields.io/badge/Dart-1a1b27?style=for-the-badge&logo=dart&logoColor=40C4FF) ![Rust](https://img.shields.io/badge/Rust-1a1b27?style=for-the-badge&logo=rust&logoColor=DEA584) ![HTML5](https://img.shields.io/badge/HTML5-1a1b27?style=for-the-badge&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-1a1b27?style=for-the-badge&logo=css3&logoColor=1572B6) |
+| **Frameworks & Runtime** | ![Laravel](https://img.shields.io/badge/Laravel-1a1b27?style=for-the-badge&logo=laravel&logoColor=FF2D20) ![Next.js](https://img.shields.io/badge/Next.js-1a1b27?style=for-the-badge&logo=next.js&logoColor=ffffff) ![Node.js](https://img.shields.io/badge/Node.js-1a1b27?style=for-the-badge&logo=node.js&logoColor=6DA55F) ![Flutter](https://img.shields.io/badge/Flutter-1a1b27?style=for-the-badge&logo=flutter&logoColor=54C5F8) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1a1b27?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC) ![Vite](https://img.shields.io/badge/Vite-1a1b27?style=for-the-badge&logo=vite&logoColor=646CFF) |
 | **Databases & ORM** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1b27?style=for-the-badge&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-1a1b27?style=for-the-badge&logo=mysql&logoColor=4479A1) ![MongoDB](https://img.shields.io/badge/MongoDB-1a1b27?style=for-the-badge&logo=mongodb&logoColor=47A248) ![SQLite](https://img.shields.io/badge/SQLite-1a1b27?style=for-the-badge&logo=sqlite&logoColor=4FC3F7) ![Prisma](https://img.shields.io/badge/Prisma-1a1b27?style=for-the-badge&logo=prisma&logoColor=ffffff) |
-| **DevOps, Tools & Design** | ![Docker](https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=ffffff) ![GitLab](https://img.shields.io/badge/GitLab-1a1b27?style=for-the-badge&logo=gitlab&logoColor=FC6D26) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-1a1b27?style=for-the-badge&logo=gitlab&logoColor=FCA121) ![Apache](https://img.shields.io/badge/Apache-1a1b27?style=for-the-badge&logo=apache&logoColor=D22128) ![NPM](https://img.shields.io/badge/NPM-1a1b27?style=for-the-badge&logo=npm&logoColor=CB3837) ![Figma](https://img.shields.io/badge/Figma-1a1b27?style=for-the-badge&logo=figma&logoColor=F24E1E) ![Canva](https://img.shields.io/badge/Canva-1a1b27?style=for-the-badge&logo=canva&logoColor=00C4CC) |
+| **Platforms, DevOps & Design** | ![GNOME](https://img.shields.io/badge/GNOME-1a1b27?style=for-the-badge&logo=gnome&logoColor=4A86CF) ![Docker](https://img.shields.io/badge/Docker-1a1b27?style=for-the-badge&logo=docker&logoColor=2496ED) ![Git](https://img.shields.io/badge/Git-1a1b27?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=ffffff) ![GitLab](https://img.shields.io/badge/GitLab-1a1b27?style=for-the-badge&logo=gitlab&logoColor=FC6D26) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-1a1b27?style=for-the-badge&logo=gitlab&logoColor=FCA121) ![Apache](https://img.shields.io/badge/Apache-1a1b27?style=for-the-badge&logo=apache&logoColor=D22128) ![NPM](https://img.shields.io/badge/NPM-1a1b27?style=for-the-badge&logo=npm&logoColor=CB3837) ![Figma](https://img.shields.io/badge/Figma-1a1b27?style=for-the-badge&logo=figma&logoColor=F24E1E) ![Canva](https://img.shields.io/badge/Canva-1a1b27?style=for-the-badge&logo=canva&logoColor=00C4CC) |
 
 </div>
 
@@ -53,12 +54,12 @@ I am a **Web Developer** with a strong interest in **Fullstack Engineering** and
 ## GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=eggball1945&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&show_icons=true" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eggball1945&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=eggball1945&theme=tokyonight&hide_border=true&show_icons=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=eggball1945&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=eggball1945&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=eggball1945&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <details>
@@ -75,9 +76,7 @@ I am a **Web Developer** with a strong interest in **Fullstack Engineering** and
 <br />
 
 <div align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=eggball1945&icon=0&color=0" alt="Profile Views" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=eggball1945&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" alt="Profile Views" />
   <br /><br />
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:24283b&height=100&section=footer" width="100%" alt="Footer" />
 </div>
